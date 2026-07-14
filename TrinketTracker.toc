@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Trinket Tracker 3.3.5a
+## Notes: Rastreador de abalorios con cargas, tiempos activos e ICD.
+## Author: LichMagne
+## Version: 1.0
+## SavedVariablesPerCharacter: TrinketTrackerDB_Char
+
+TrinketDB.lua
+Core.lua
